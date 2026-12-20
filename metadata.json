@@ -1,0 +1,6 @@
+{
+  "name": "AccessMap 2.0",
+  "description": "Trustworthy Accessibility for Every Journey — confidence-scored route planning and live obstacle reporting from SKCET to Kuniamuthur Bus Stop and Coimbatore Medical College Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
